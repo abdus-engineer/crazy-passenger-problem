@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "crazy-passenger-problem", "crazy-passenger-problem\crazy-passenger-problem.csproj", "{65F521CC-08F1-4759-8A9A-91DC48AB96F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "crazy-passenger-unit-test", "crazy-passenger-unit-test\crazy-passenger-unit-test.csproj", "{8D0A6780-A747-4B8B-918A-4E40D76F44B7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65F521CC-08F1-4759-8A9A-91DC48AB96F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65F521CC-08F1-4759-8A9A-91DC48AB96F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65F521CC-08F1-4759-8A9A-91DC48AB96F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65F521CC-08F1-4759-8A9A-91DC48AB96F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D0A6780-A747-4B8B-918A-4E40D76F44B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D0A6780-A747-4B8B-918A-4E40D76F44B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D0A6780-A747-4B8B-918A-4E40D76F44B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D0A6780-A747-4B8B-918A-4E40D76F44B7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0C076E8C-D576-40E9-BAF8-0EE1E7B64BF5}
+	EndGlobalSection
+EndGlobal
